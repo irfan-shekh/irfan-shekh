@@ -1,4 +1,4 @@
-# Hi, I'm Irfan sheh 👋
+# Hi, I'm Irfan shekh 👋
 
 ### Computer Science & Engineering Graduate \| Data Science \| AI/ML \| Full-Stack Development
 
